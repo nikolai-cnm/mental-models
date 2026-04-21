@@ -1,11 +1,13 @@
 name: Deploy Mental Models til SiteGround
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - main
     paths:
       - 'Mental-models-NikMik/**'
+      - '.github/workflows/deploy.yml'
 
 jobs:
   deploy:
